@@ -1,0 +1,39 @@
+{
+  "best_model": "Support Vector Machine",
+  "test_accuracy": 0.9667,
+  "cv_accuracy": 0.9667,
+  "cv_std": 0.0312,
+  "classes": [
+    "Iris-setosa",
+    "Iris-versicolor",
+    "Iris-virginica"
+  ],
+  "features": [
+    "SepalLengthCm",
+    "SepalWidthCm",
+    "PetalLengthCm",
+    "PetalWidthCm"
+  ],
+  "all_models": {
+    "Logistic Regression": {
+      "cv_accuracy": 0.9583,
+      "cv_std": 0.0264,
+      "test_accuracy": 0.9333
+    },
+    "K-Nearest Neighbors": {
+      "cv_accuracy": 0.9667,
+      "cv_std": 0.0312,
+      "test_accuracy": 0.9333
+    },
+    "Decision Tree": {
+      "cv_accuracy": 0.9417,
+      "cv_std": 0.0204,
+      "test_accuracy": 0.9
+    },
+    "Support Vector Machine": {
+      "cv_accuracy": 0.9667,
+      "cv_std": 0.0312,
+      "test_accuracy": 0.9667
+    }
+  }
+}
